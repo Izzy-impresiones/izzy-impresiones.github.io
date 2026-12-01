@@ -864,5 +864,21 @@
     "dia_de_la_madre": false,
     "navidad": true,
     "orden": 56
+  },
+  {
+    "slug": "adorno-navideno-puerta",
+    "nombre": "Adorno navideño para puerta",
+    "categoria": "Decoración",
+    "precio": 12000,
+    "colores": "*",
+    "imagenes": [
+      "img/productos/adorno-navideno-puerta-1.webp",
+      "img/productos/adorno-navideno-puerta-2.webp"
+    ],
+    "descripcion": "Corona navideña con pesebre y estrellas, ideal para decorar tu puerta esta Navidad. Personalizala en cualquier color disponible. Imágenes ilustrativas. 🎄",
+    "dia_de_la_madre": false,
+    "navidad": true,
+    "orden": 57,
+    "oculto": true
   }
 ]
