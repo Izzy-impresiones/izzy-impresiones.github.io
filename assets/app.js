@@ -9,17 +9,18 @@ const IZZY = {
 };
 
 const COLORES = {
-  "Amarillo flúor":"#e4ef3b","Verde":"#5e7952","Azul":"#3658a3","Marrón":"#76513a","Oro":"#b39a53",
-  "Nova":"#5b4fc4","Magenta flúor":"#de429a","Rojo":"#b94239","Amarillo":"#e9c957","Morado":"#79548a",
-  "Esmeralda":"#287f68","Rosa claro":"#e8c4c6","Blanco":"#f4f2ec","Negro":"#282a28",
-  "Celeste":"#99c5dc","Gris plomo":"#686c6d","Naranja":"#de8b4d","Piel":"#dab899",
-  "Salmón":"#ef8f7b","Lila":"#c5a3d8"
+  "Blanco":"#f4f2ec","Negro":"#282a28","Gris plomo":"#686c6d","Marrón":"#76513a","Piel 720":"#dab899","Oro":"#b39a53",
+  "Rojo":"#b94239","Naranja":"#de8b4d","Amarillo":"#e9c957","Salmón":"#ef8f7b","Azul celeste":"#99c5dc",
+  "Verde":"#5e7952","Verde Pixel":"#398900","Verde esmeralda":"#287f68","Violeta":"#79548a",
+  "Rosa claro":"#e8c4c6","Violeta claro":"#c5a3d8","Magenta flúor":"#de429a","Amarillo flúor":"#e4ef3b","Naranja flúor":"#ff5700",
+  "Nova":"#39254f","Bicolor morado + azul":"#6540b5"
 };
 const TODOS_LOS_COLORES = Object.keys(COLORES);
-const COLORES_NUEVOS = ["Salmón", "Lila"];
-// Filamentos translúcidos: se muestran con brillo y transparencia
-const TRANSLUCIDOS = { "Nova": "radial-gradient(circle at 32% 28%,rgba(255,255,255,.65),transparent 42%),linear-gradient(135deg,#8f7ff2,#4b3fb4 70%,#3a2f96)" };
-const fondoColor = c => TRANSLUCIDOS[c] || COLORES[c] || "#ccc";
+const COLORES_NUEVOS = ["Bicolor morado + azul"];
+const TRANSLUCIDOS = { "Nova": "radial-gradient(circle at 32% 28%,rgba(255,255,255,.48),transparent 42%),linear-gradient(135deg,#76528e,#39254f 65%,#19151f)" };
+const BICOLOR = { "Bicolor morado + azul": "linear-gradient(135deg,#852eb9 0%,#852eb9 48%,#3658a3 52%,#3658a3 100%)" };
+const ALIAS_COLORES = {"Morado":"Violeta","Celeste":"Azul celeste","Esmeralda":"Verde esmeralda","Piel":"Piel 720","Lila":"Violeta claro"};
+const fondoColor = c => TRANSLUCIDOS[c] || BICOLOR[c] || COLORES[c] || "#ccc";
 const CATEGORIAS = ["Hogar","Organización","Decoración","Llaveros","Lámparas","Regalos","Figuras","Personalizados","Otros"];
 
 /* ===== Íconos ===== */
@@ -34,7 +35,7 @@ const ICON = {
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const precio = p => p == null ? "Consultar precio" : "$ " + p.toLocaleString("es-AR");
-const coloresDe = p => p.colores === "*" ? TODOS_LOS_COLORES : (p.colores || []);
+const coloresDe = p => p.colores === "*" ? TODOS_LOS_COLORES : [...new Set((p.colores || []).map(c => ALIAS_COLORES[c] || c).filter(c => TODOS_LOS_COLORES.includes(c)))];
 const waLink = msg => `https://wa.me/${IZZY.whatsapp}?text=${encodeURIComponent(msg)}`;
 const waProducto = (p, color) =>
   waLink(`¡Hola! Vi en la página este producto: ${p.nombre}${color ? ` (color ${color})` : ""}. ¿Me pasás info?`);
