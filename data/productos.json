@@ -879,5 +879,33 @@
     "dia_de_la_madre": false,
     "navidad": true,
     "orden": 57
+  },
+  {
+    "slug": "perrito-soporte-para-celular",
+    "nombre": "Perrito soporte para celular",
+    "categoria": "Organización",
+    "precio": 8000,
+    "colores": "*",
+    "imagenes": [
+      "img/productos/perrito-soporte-para-celular.webp"
+    ],
+    "descripcion": "Apoyá el borde inferior del celular en la ranura de la base y dejá que el perrito lo sostenga con sus patitas. Ideal para ver videos o hacer videollamadas con las manos libres. Personalizalo en cualquier color. Precio por unidad.",
+    "dia_de_la_madre": false,
+    "navidad": false,
+    "orden": 58
+  },
+  {
+    "slug": "porta-sahumerio-harry-potter",
+    "nombre": "Porta sahumerio de Harry Potter",
+    "categoria": "Decoración",
+    "precio": 7000,
+    "colores": "*",
+    "imagenes": [
+      "img/productos/porta-sahumerio-harry-potter.webp"
+    ],
+    "descripcion": "Colocá la varilla del sahumerio en la mano de Harry Potter para que parezca su varita mágica. La bandeja alargada recoge la ceniza. Personalizalo en cualquier color.",
+    "dia_de_la_madre": false,
+    "navidad": false,
+    "orden": 59
   }
 ]
