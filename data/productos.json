@@ -907,5 +907,21 @@
     "dia_de_la_madre": false,
     "navidad": false,
     "orden": 59
+  },
+  {
+    "slug": "organizador-tipo-estante-3-niveles",
+    "nombre": "Organizador tipo estante de 3 niveles",
+    "categoria": "Organización",
+    "precio": 23000,
+    "colores": "*",
+    "imagenes": [
+      "img/productos/organizador-tipo-estante-3-niveles-medidas.webp",
+      "img/productos/organizador-tipo-estante-3-niveles-negro.webp",
+      "img/productos/organizador-tipo-estante-3-niveles-perfumes.webp"
+    ],
+    "descripcion": "Ordená tus perfumes, cosméticos o figuras en tres niveles escalonados para tener todo a la vista. Mide 24 cm de ancho, 25 cm de profundidad y 13 cm de alto. Elegí el color que más te guste. Los perfumes de la foto son ilustrativos y no están incluidos.",
+    "dia_de_la_madre": false,
+    "navidad": false,
+    "orden": 60
   }
 ]
