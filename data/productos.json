@@ -937,5 +937,21 @@
     "dia_de_la_madre": false,
     "navidad": false,
     "orden": 61
+  },
+  {
+    "slug": "tabla-de-picadas-river-y-boca",
+    "nombre": "Tabla de picadas River y Boca",
+    "categoria": "Otros",
+    "precio": 13000,
+    "colores": [],
+    "imagenes": [
+      "img/productos/tabla-de-picadas-river-y-boca-1.webp",
+      "img/productos/tabla-de-picadas-river-y-boca-2.webp",
+      "img/productos/tabla-de-picadas-river-y-boca-3.webp"
+    ],
+    "descripcion": "Una tabla práctica para compartir una picada mientras mirás el partido. Elegí tu equipo al hacer el pedido.\n\nRiver: 21 × 26 × 2,2 cm.\nBoca: 22 × 25 × 2,9 cm.\n\nPrecio por unidad. Imágenes ilustrativas. No incluye alimentos.",
+    "dia_de_la_madre": false,
+    "navidad": false,
+    "orden": 62
   }
 ]
