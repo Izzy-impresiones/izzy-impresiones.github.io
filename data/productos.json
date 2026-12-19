@@ -922,5 +922,20 @@
     "dia_de_la_madre": false,
     "navidad": false,
     "orden": 60
+  },
+  {
+    "slug": "expositor-multiple-de-relojes",
+    "nombre": "Expositor múltiple de relojes",
+    "categoria": "Organización",
+    "precio": 11000,
+    "colores": "*",
+    "imagenes": [
+      "img/productos/expositor-multiple-de-relojes-1.webp",
+      "img/productos/expositor-multiple-de-relojes-2.webp"
+    ],
+    "descripcion": "Organizá y exhibí hasta 5 relojes en un solo lugar. Usá la bandeja inferior para guardar anillos, pulseras y otros accesorios. Elegí el color que más te guste. Los relojes no están incluidos.",
+    "dia_de_la_madre": false,
+    "navidad": false,
+    "orden": 61
   }
 ]
